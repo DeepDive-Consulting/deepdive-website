@@ -549,4 +549,13 @@ section.faq .faq-list details p {color:#326052;background:#f8fcfb;padding-top:10
 }
 @media(prefers-reduced-motion:reduce){:is(.mast .links,#inhalt#inhalt) :is(a.btn[href$="#termin"],button.btn[type="submit"]){transition:none!important}}
 
-.offer-question{max-width:65ch;margin:1.5rem 0 0;padding:.6rem 0 .6rem 1rem;border-left:3px solid #347182;color:#194d54}.offer-question p{margin:.25rem 0}.offer-question a{font-weight:700;text-underline-offset:.2em}
+
+.offer-picker-wrap{display:none}
+@media(max-width:900px){
+ .spot .spot-nav{display:none}
+ .offer-picker-wrap{position:relative;display:block;margin:10px 0 16px}
+ .spot .offer-picker{display:block;appearance:none;width:100%;margin:0;min-height:48px;padding:12px 54px 12px 16px;border:1px solid #63939c;border-radius:12px;background:#fff;color:#144f57;font:650 1rem/1.35 "Segoe UI",sans-serif;box-shadow:0 2px 6px #164c5512;cursor:pointer}
+ .offer-picker-wrap:after{content:"";position:absolute;right:17px;top:50%;width:9px;height:9px;border:solid #195f6b;border-width:0 2px 2px 0;transform:translateY(-70%) rotate(45deg);pointer-events:none}
+ .spot .offer-picker:focus-visible{outline:3px solid #19738b;outline-offset:3px}
+ .spot .player button{min-width:42px;min-height:42px}
+}
