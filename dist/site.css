@@ -467,3 +467,29 @@ section.faq .faq-list details p {color:#326052;background:#f8fcfb;padding-top:10
 .about-more{margin-top:12px;color:#175660;font-weight:650}
 .about-more summary{cursor:pointer;width:fit-content}
 .about-more p{font-weight:400}
+
+.brand{padding:0}
+.brand .brand-title{display:block;font:800 1.12em/1.05 "Segoe UI",sans-serif;letter-spacing:.015em}
+.brand .initial-c{font-size:1em}
+.mast .brand .wordmark svg.gear-o,.mast:not(.over-content) .brand svg.gear-o,.footer .brand .wordmark svg.gear-o{width:1.04em;height:1.04em;vertical-align:-.12em}
+.footer .brand .wordmark svg.gear-o{color:#a73545}
+.hero{background:#f1f8f5}
+.hero::before{display:none}
+.hero .hero-inner{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:clamp(22px,3vw,48px);align-items:center;padding-block:clamp(24px,3.8vw,60px);min-height:0}
+.hero .hero-copy{width:auto;margin:0;padding:0}
+.hero .hero-copy h1{font-size:clamp(2.4rem,4.35vw,4.25rem);max-width:15ch;line-height:1.02}
+.hero .hero-copy .lede{max-width:52ch;margin-block:1em;color:#254c46}
+.hero .hero-copy .eyebrow{font-weight:650;letter-spacing:.09em;color:#316660}
+.hero .hero-portrait{margin:0;align-self:center;min-width:0}
+.hero .hero-photo{position:static;display:block;width:100%;height:auto;object-fit:contain;order:initial;border-radius:12px}
+.hero .hero-portrait .byline{position:static;display:flex;flex-wrap:wrap;gap:3px 10px;justify-content:flex-start;align-items:baseline;text-align:left;width:100%;padding:7px 0 0;background:none;border:0;box-shadow:none;backdrop-filter:none}
+.hero .byline strong,.hero .byline span{display:inline}
+.service .service-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.service .service-actions .method-hint{flex:1 0 100%;margin:0}
+.service .service-actions :is(a,button){display:inline-flex;align-items:center;justify-content:center;min-height:38px;line-height:1.2;font-size:.88rem;margin:0}
+.service .service-actions :is(.view-method,.btn){padding:8px 12px}
+#bestandsanalyse .orbit-scene{aspect-ratio:auto;display:block;background:#fbf6e8}
+#bestandsanalyse .orbit-landscape{position:static;display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:contain}
+#bestandsanalyse .method-orbit{background:#183e41;padding:9px 12px}
+.model-reference{display:block;font-size:.76rem;line-height:1.45;margin:7px 15px}
+@media(max-width:720px){.hero .hero-inner{width:calc(100% - 36px);grid-template-columns:1fr;gap:16px;margin:auto}.hero .hero-copy h1{font-size:clamp(2.25rem,8vw,3rem)}}
