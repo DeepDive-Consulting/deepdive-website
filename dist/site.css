@@ -548,3 +548,5 @@ section.faq .faq-list details p {color:#326052;background:#f8fcfb;padding-top:10
  box-shadow:inset 0 1px 2px #856a3033,0 1px 0 #20576b!important
 }
 @media(prefers-reduced-motion:reduce){:is(.mast .links,#inhalt#inhalt) :is(a.btn[href$="#termin"],button.btn[type="submit"]){transition:none!important}}
+
+.offer-question{max-width:65ch;margin:1.5rem 0 0;padding:.6rem 0 .6rem 1rem;border-left:3px solid #347182;color:#194d54}.offer-question p{margin:.25rem 0}.offer-question a{font-weight:700;text-underline-offset:.2em}
