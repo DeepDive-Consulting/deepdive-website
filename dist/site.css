@@ -493,3 +493,11 @@ section.faq .faq-list details p {color:#326052;background:#f8fcfb;padding-top:10
 #bestandsanalyse .method-orbit{background:#183e41;padding:9px 12px}
 .model-reference{display:block;font-size:.76rem;line-height:1.45;margin:7px 15px}
 @media(max-width:720px){.hero .hero-inner{width:calc(100% - 36px);grid-template-columns:1fr;gap:16px;margin:auto}.hero .hero-copy h1{font-size:clamp(2.25rem,8vw,3rem)}}
+
+.brand{--mark-red:#f33631}
+.mast .brand .wordmark svg.gear-o,.mast:not(.over-content) .brand svg.gear-o,.footer .brand .wordmark svg.gear-o{color:var(--mark-red)}
+.brand .ddc{position:relative;border:0;padding-right:15px}
+.brand .ddc:after{content:"";position:absolute;right:2px;top:3%;height:94%;width:4px;transform:skewX(-11deg);background:linear-gradient(to bottom,currentColor 0 65%,transparent 65% 72%,var(--mark-red) 72%);border-radius:1px}
+.mast.anchor-visible{transform:translateY(0)!important}
+#bestandsanalyse .phase-note small{display:none}
+#bestandsanalyse .phase-progress i{transform:scaleX(1)}
