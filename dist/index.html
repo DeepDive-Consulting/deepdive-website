@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#104d49">
 <meta name="description" content="Wirtschaftspsychologische Beratung für KMU, Startups und Privatpersonen. David Hellmich prüft Dienstleistungen, Websites und Shops und begleitet Personal und Veränderung.">
 <title>Deep Dive Consulting · David Hellmich</title>
+<link rel="icon" type="image/svg+xml" href="ddc-icon.svg">
 <link rel="stylesheet" href="site.css">
 </head>
 <body id="anfang">
@@ -39,8 +40,31 @@
 <div class="wrap">
 <p class="eyebrow">Kostenlos · 30 Minuten · Video</p>
 <h2 id="booking-heading">Erstgespräch <em>buchen.</em></h2>
+<aside class="booking-notice" id="year-end-notice" aria-label="Hinweis zum Jahreswechsel">
+  <img src="ddc-icon.svg" alt="" width="50" height="50">
+  <div><strong>Neue Aufträge und Erstgespräche ab Januar 2027</strong>
+  <p>Bis zum Jahreswechsel bin ich ausgebucht. Sie können mir auch jetzt <a href="#kontakt">Ihr Anliegen per E-Mail schildern</a>. Wenn ein kurzes Gespräch hilft, rufe ich Sie gegebenenfalls zurück.</p></div>
+</aside>
 <p class="booking-intro">Wählen Sie einen Tag und eine freie Uhrzeit. Im nächsten Schritt können Sie kurz angeben, worüber Sie sprechen möchten.</p>
-<div id="booking-calendar"></div>
+<p class="booking-hours"><strong>Bürozeiten</strong> Montag bis Freitag, 09:00–12:00 und 16:00–17:30 Uhr · Berliner Zeit</p>
+<div class="booking-frame">
+  <div class="booking-brand"><img src="ddc-icon.svg" alt="" width="42" height="42"><strong>Deep Dive Consulting</strong></div>
+  <div id="booking-calendar"></div>
+</div>
+<details class="booking-dates">
+  <summary>Kalenderwochen, Wochenenden und Feiertage</summary>
+  <div class="booking-date-nav">
+    <button id="booking-previous-month" type="button" aria-label="Vorherigen Monat anzeigen">‹</button>
+    <strong id="booking-month" aria-live="polite"></strong>
+    <button id="booking-next-month" type="button" aria-label="Nächsten Monat anzeigen">›</button>
+  </div>
+  <table class="booking-date-table" aria-label="Kalenderübersicht für Sachsen-Anhalt">
+    <thead><tr><th scope="col">KW</th><th scope="col">Mo</th><th scope="col">Di</th><th scope="col">Mi</th><th scope="col">Do</th><th scope="col">Fr</th><th scope="col">Sa</th><th scope="col">So</th></tr></thead>
+    <tbody id="booking-date-weeks"></tbody>
+  </table>
+  <p class="booking-date-key">Wochenenden sind hinterlegt. Feiertage in Sachsen-Anhalt sind farbig markiert und hier aufgeführt:</p>
+  <ul id="booking-holidays"></ul>
+</details>
 <p class="booking-links"><a href="https://cal.com/deepdive-consulting/30min">Kalender auf Cal.com öffnen</a><a href="#kontakt">Lieber eine Nachricht schreiben?</a></p>
 </div>
 </section>
