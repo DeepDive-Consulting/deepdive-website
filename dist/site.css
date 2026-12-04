@@ -551,6 +551,17 @@ section.faq .faq-list details p {color:#326052;background:#f8fcfb;padding-top:10
 
 
 .offer-picker-wrap{display:none}
+.brand { gap: 14px; padding-inline-end: 3px }
+.brand .ddc::after { transform: rotate(15deg); transform-origin: 50% 100% }
+.brand .wordmark { transform: skewX(-5deg); transform-origin: left bottom }
+.brand .brand-title { margin-inline-start: .13em }
+
+.booking-intro { max-width: 62ch; margin: 14px 0 24px }
+#booking-calendar { width: 100%; min-width: 0 }
+.booking-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 16px 0 0 }
+.booking-links a { color: inherit; text-underline-offset: .2em }
+#kontakt { scroll-margin-top: var(--header-height) }
+
 @media(max-width:900px){
  .spot .spot-nav{display:none}
  .offer-picker-wrap{position:relative;display:block;margin:10px 0 16px}
