@@ -551,23 +551,46 @@ section.faq .faq-list details p {color:#326052;background:#f8fcfb;padding-top:10
 
 
 .offer-picker-wrap{display:none}
-.brand { gap: 4px; padding-inline-end: 3px }
-.brand .ddc { padding-right: 17px }
-.brand .ddc::after { width: 7px; height: 75%; top: -6%; right: 3px; transform: rotate(23deg); transform-origin: 50% 100% }
+.brand { gap: 12px; padding-inline-end: 3px }
+.brand .ddc { padding-right: 18px; font-style: normal; letter-spacing: -.08em }
+.brand .ddc-c { display: inline-block; width: .66em; height: .7em; margin-inline-start: .015em; vertical-align: -.015em }
+.brand .ddc::after { width: 7px; height: 75%; top: -6%; right: 3px; transform: rotate(17deg); transform-origin: 50% 100% }
 .brand .ddc::before { width: 7px; height: 7px; right: 4px }
 .brand .brand-initial { display: inline-block; width: .72em; height: .81em; vertical-align: -.045em; overflow: visible }
 
 .booking-intro { max-width: 62ch; margin: 14px 0 24px }
-.booking-notice { display: flex; align-items: flex-start; gap: 14px; max-width: 72ch; margin: 20px 0; padding: 16px; border: 1px solid #aa792e; border-inline-start-width: 5px; border-radius: 12px; background: #fff3d4; color: #473009 }
-.booking-notice[hidden] { display: none }
-.booking-notice img { flex: none }
-.booking-notice p { margin: 4px 0 0 }
+.booking-notice { max-width: 70ch; margin: 18px 0; padding-inline-start: 14px; border-inline-start: 2px solid #438477; color: #244b43 }
 .booking-notice a { color: inherit; text-underline-offset: .15em }
 .booking-hours { margin: 0 0 12px; color: #164b45 }
 .booking-frame { padding: clamp(8px, 2vw, 22px); border: 2px solid #4f8e83; border-radius: 16px; background: #f4fbf8; box-shadow: 0 5px 16px #104d4917 }
 .booking-brand { display: flex; align-items: center; gap: 9px; margin: 0 0 10px; color: #104d49 }
-#booking-calendar { width: 100%; min-width: 0 }
-.booking-holiday-note { margin: 12px 0 0; color: #164b45 }
+#booking-calendar:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(14rem, .45fr); gap: clamp(14px, 3vw, 36px) }
+.booking-month-nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px }
+.booking-month-nav h3,.booking-times h3 { margin: 0; font-size: 1.1rem; color: #104d49 }
+.booking-month-nav button { min-width: 44px; min-height: 44px; background: #fff; color: #104d49; border: 1px solid #8cb8ad; border-radius: 8px; font-size: 1.4rem; cursor: pointer }
+.booking-month-nav button:disabled { opacity: .48; cursor: default }
+.booking-grid { width: 100%; table-layout: fixed; border-spacing: 3px; text-align: center; font-variant-numeric: tabular-nums }
+.booking-grid th { color: #315d54; font-size: .88rem; font-weight: 650 }
+.booking-grid td { height: 44px; border-radius: 7px; background: #fff; color: #516861; border: 1px solid #d5e6e1 }
+.booking-grid td:empty { background: transparent; border-color: transparent }
+.booking-grid :is(th,td):nth-child(n+7) { background: #e4f0eb; border-radius: 7px }
+.booking-grid td.booking-holiday { background: #ffe8ad; color: #613e0d; border-color: #e3c37c }
+.booking-grid td:has(button) { padding: 0; border: 0 }
+.booking-grid button,.booking-slot { min-height: 44px; background: #e0f3eb; border: 1px solid #81b9a7; border-radius: 7px; color: #124e42; font: inherit; font-weight: 700 }
+.booking-grid button { width: 100%; cursor: pointer }
+.booking-grid button:is(:hover,[aria-pressed="true"]),.booking-slot:hover { background: #17665b; border-color: #17665b; color: #fff }
+.booking-holidays { display: flex; flex-wrap: wrap; gap: 6px 12px; padding: 0; margin: 10px 0 0; list-style: none; color: #61410e; font-size: .875rem }
+.booking-holidays li { padding: 2px 6px; border-radius: 5px; background: #fff0c8 }
+.booking-times { padding: 12px 0 0 16px; border-inline-start: 1px solid #a9cec3 }
+#booking-status { margin-block: 8px }
+#booking-status:empty { display: none }
+#booking-slots { display: grid; grid-template-columns: repeat(auto-fit,minmax(5rem,1fr)); gap: 6px; margin-top: 12px }
+.booking-slot { display: grid; place-items: center; text-decoration: none }
+@media(max-width:720px){
+ #booking-calendar:not([hidden]) { grid-template-columns: minmax(0,1fr) }
+ .booking-times { padding: 14px 0 0; border-inline-start: 0; border-top: 1px solid #a9cec3 }
+ .booking-grid { border-spacing: 2px }
+}
 .booking-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 16px 0 0 }
 .booking-links a { color: inherit; text-underline-offset: .2em }
 #kontakt { scroll-margin-top: var(--header-height) }
