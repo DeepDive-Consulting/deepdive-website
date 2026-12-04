@@ -551,12 +551,11 @@ section.faq .faq-list details p {color:#326052;background:#f8fcfb;padding-top:10
 
 
 .offer-picker-wrap{display:none}
-.brand { gap: 8px; padding-inline-end: 3px }
-.brand .ddc { font-style: italic; padding-right: 17px }
+.brand { gap: 4px; padding-inline-end: 3px }
+.brand .ddc { padding-right: 17px }
 .brand .ddc::after { width: 7px; height: 75%; top: -6%; right: 3px; transform: rotate(23deg); transform-origin: 50% 100% }
 .brand .ddc::before { width: 7px; height: 7px; right: 4px }
-.brand .wordmark { transform: skewX(-10deg) rotate(-3deg); transform-origin: left bottom }
-.brand .brand-title { margin-inline-start: .18em }
+.brand .brand-initial { display: inline-block; width: .72em; height: .81em; vertical-align: -.045em; overflow: visible }
 
 .booking-intro { max-width: 62ch; margin: 14px 0 24px }
 .booking-notice { display: flex; align-items: flex-start; gap: 14px; max-width: 72ch; margin: 20px 0; padding: 16px; border: 1px solid #aa792e; border-inline-start-width: 5px; border-radius: 12px; background: #fff3d4; color: #473009 }
@@ -568,17 +567,7 @@ section.faq .faq-list details p {color:#326052;background:#f8fcfb;padding-top:10
 .booking-frame { padding: clamp(8px, 2vw, 22px); border: 2px solid #4f8e83; border-radius: 16px; background: #f4fbf8; box-shadow: 0 5px 16px #104d4917 }
 .booking-brand { display: flex; align-items: center; gap: 9px; margin: 0 0 10px; color: #104d49 }
 #booking-calendar { width: 100%; min-width: 0 }
-.booking-dates { max-width: 40rem; margin-top: 16px; padding: 12px; color: #104d49; border: 1px solid #4f8e83; border-radius: 12px; background: #f4fbf8 }
-.booking-dates summary { cursor: pointer; font-weight: 700 }
-.booking-date-nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 14px 0 6px }
-.booking-date-nav button { min-width: 44px; min-height: 44px; border: 1px solid #4f8e83; border-radius: 8px; background: #fff; color: inherit; font-size: 1.35rem; cursor: pointer }
-.booking-date-table { width: 100%; border-collapse: separate; border-spacing: 3px; table-layout: fixed; text-align: center; font-variant-numeric: tabular-nums }
-.booking-date-table th,.booking-date-table td { padding: 4px 0; border-radius: 4px }
-.booking-date-table td { background: white }
-.booking-date-table :is(th,td):nth-child(n+7) { background: #d7eee6 }
-.booking-date-table td.holiday { background: #ffd978; color: #422d06; font-weight: 750 }
-.booking-date-key { margin: 10px 0 0 }
-#booking-holidays { margin: 4px 0 0; padding-inline-start: 22px }
+.booking-holiday-note { margin: 12px 0 0; color: #164b45 }
 .booking-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 16px 0 0 }
 .booking-links a { color: inherit; text-underline-offset: .2em }
 #kontakt { scroll-margin-top: var(--header-height) }

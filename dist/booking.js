@@ -22,7 +22,9 @@ window.Cal('ui', {
     light: {
       'cal-brand': '#17665b',
       'cal-brand-text': '#ffffff',
-      'cal-border': '#9fc7bf',
+      'cal-border': '#97bcb1',
+      'cal-border-subtle': '#c5ded5',
+      'cal-bg-subtle': '#e5f3ed',
       'cal-border-booker': '#659c91',
       'cal-border-booker-width': '1px',
     },
@@ -41,11 +43,9 @@ document.head.append(embed);
 
 const utcDate = (year, month, day) => new Date(Date.UTC(year, month, day));
 const addDays = (date, days) => utcDate(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate() + days);
-const fullMonth = new Intl.DateTimeFormat('de-DE', { month: 'long', year: 'numeric', timeZone: 'UTC' });
-const displayDay = new Intl.DateTimeFormat('de-DE', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
+const displayDay = new Intl.DateTimeFormat('de-DE', { day: 'numeric', month: 'long', timeZone: 'UTC' });
 const isoDay = date => date.toISOString().slice(0, 10);
-const [currentYear, currentMonth] = berlinDate.split('-').map(Number);
-let monthShown = utcDate(currentYear, currentMonth - 1, 1);
+const currentYear = Number(berlinDate.slice(0, 4));
 
 function easterSunday(year) {
   // Gregorian computus.
@@ -74,54 +74,12 @@ function holidaysFor(year) {
   ]);
 }
 
-function calendarWeek(monday) {
-  const thursday = addDays(monday, 3);
-  const yearStart = utcDate(thursday.getUTCFullYear(), 0, 1);
-  return Math.floor((thursday - yearStart) / 604800000) + 1;
-}
+const upcomingHolidays = [...holidaysFor(currentYear), ...holidaysFor(currentYear + 1)]
+  .filter(([date]) => date >= berlinDate)
+  .sort(([first], [second]) => first.localeCompare(second))
+  .slice(0, 3)
+  .map(([date, name]) => `${displayDay.format(new Date(date))} · ${name}`);
 
-function renderDates() {
-  const month = monthShown.getUTCMonth();
-  const holidays = holidaysFor(monthShown.getUTCFullYear());
-  const weeks = document.getElementById('booking-date-weeks');
-  const holidayList = document.getElementById('booking-holidays');
-  document.getElementById('booking-month').textContent = fullMonth.format(monthShown);
-  weeks.replaceChildren();
-  holidayList.replaceChildren();
-  const firstMonday = addDays(monthShown, -((monthShown.getUTCDay() + 6) % 7));
-  for (let monday = firstMonday; addDays(monday, 6) >= monthShown && monday < utcDate(monthShown.getUTCFullYear(), month + 1, 1); monday = addDays(monday, 7)) {
-    const row = weeks.insertRow();
-    const week = document.createElement('th');
-    week.scope = 'row';
-    week.textContent = calendarWeek(monday);
-    row.append(week);
-    for (let offset = 0; offset < 7; offset++) {
-      const day = addDays(monday, offset);
-      const cell = row.insertCell();
-      if (day.getUTCMonth() !== month) continue;
-      cell.textContent = day.getUTCDate();
-      const holiday = holidays.get(isoDay(day));
-      if (!holiday) continue;
-      cell.className = 'holiday';
-      cell.title = holiday;
-      cell.setAttribute('aria-label', `${displayDay.format(day)}, ${holiday}`);
-      const item = document.createElement('li');
-      item.textContent = `${displayDay.format(day)} · ${holiday}`;
-      holidayList.append(item);
-    }
-  }
-  if (!holidayList.children.length) {
-    const item = document.createElement('li');
-    item.textContent = 'In diesem Monat gibt es keine landesweiten Feiertage.';
-    holidayList.append(item);
-  }
-}
-
-function changeMonth(offset) {
-  monthShown = utcDate(monthShown.getUTCFullYear(), monthShown.getUTCMonth() + offset, 1);
-  renderDates();
-}
-
-document.getElementById('booking-previous-month').addEventListener('click', () => changeMonth(-1));
-document.getElementById('booking-next-month').addEventListener('click', () => changeMonth(1));
-renderDates();
+const holidayNote = document.getElementById('booking-holiday-note');
+holidayNote.textContent = `Nächste Feiertage in Sachsen-Anhalt: ${upcomingHolidays.join(', ')}.`;
+holidayNote.hidden = false;
