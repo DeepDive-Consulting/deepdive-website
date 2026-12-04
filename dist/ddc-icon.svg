@@ -1,5 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="letter-colors" gradientUnits="userSpaceOnUse" x1="25" y1="31" x2="46" y2="104">
+      <stop offset=".52" stop-color="#fff"/>
+      <stop offset=".52" stop-color="#ff665b"/>
+    </linearGradient>
+  </defs>
   <circle cx="64" cy="64" r="63" fill="#104d49"/>
-  <path d="M62 27h21L68 77H52z" fill="#fff"/>
-  <circle cx="55" cy="94" r="9" fill="#ff665b"/>
+  <path d="M16 79V49h6a15 15 0 0 1 0 30Zm27 0V49h6a15 15 0 0 1 0 30Zm50-26a15 15 0 1 0 0 22" fill="none" stroke="url(#letter-colors)" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M108 45h10l-7 27h-7z" fill="url(#letter-colors)"/>
+  <circle cx="104" cy="81" r="4.7" fill="#ff665b"/>
 </svg>
