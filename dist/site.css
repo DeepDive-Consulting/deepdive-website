@@ -553,10 +553,8 @@ section.faq .faq-list details p {color:#326052;background:#f8fcfb;padding-top:10
 .offer-picker-wrap{display:none}
 .brand { gap: 12px; padding-inline-end: 3px }
 .brand .ddc { padding-right: 18px; font-style: normal; letter-spacing: -.08em }
-.brand .ddc-c { display: inline-block; width: .66em; height: .7em; margin-inline-start: .015em; vertical-align: -.015em }
 .brand .ddc::after { width: 7px; height: 75%; top: -6%; right: 3px; transform: rotate(17deg); transform-origin: 50% 100% }
 .brand .ddc::before { width: 7px; height: 7px; right: 4px }
-.brand .brand-initial { display: inline-block; width: .72em; height: .81em; vertical-align: -.045em; overflow: visible }
 
 .booking-intro { max-width: 62ch; margin: 14px 0 24px }
 .booking-notice { max-width: 70ch; margin: 18px 0; padding-inline-start: 14px; border-inline-start: 2px solid #438477; color: #244b43 }
@@ -573,13 +571,15 @@ section.faq .faq-list details p {color:#326052;background:#f8fcfb;padding-top:10
 .booking-grid th { color: #315d54; font-size: .88rem; font-weight: 650 }
 .booking-grid td { height: 44px; border-radius: 7px; background: #fff; color: #516861; border: 1px solid #d5e6e1 }
 .booking-grid td:empty { background: transparent; border-color: transparent }
-.booking-grid :is(th,td):nth-child(n+7) { background: #e4f0eb; border-radius: 7px }
-.booking-grid td.booking-holiday { background: #ffe8ad; color: #613e0d; border-color: #e3c37c }
+.booking-grid th:not(:first-child) { background: #e0efe9; border-radius: 6px }
+.booking-grid th:nth-child(n+7),.booking-grid td.booking-weekend { background: #dce5f1; color: #374c68; border-color: #bdcce1; border-radius: 7px }
+.booking-grid td.booking-unavailable { background: #eaeceb; color: #606765; border-color: #d5dad7 }
+.booking-grid td.booking-holiday { background: #ffe4a0; color: #613e0d; border-color: #d5ab50 }
 .booking-grid td:has(button) { padding: 0; border: 0 }
 .booking-grid button,.booking-slot { min-height: 44px; background: #e0f3eb; border: 1px solid #81b9a7; border-radius: 7px; color: #124e42; font: inherit; font-weight: 700 }
 .booking-grid button { width: 100%; cursor: pointer }
 .booking-grid button:is(:hover,[aria-pressed="true"]),.booking-slot:hover { background: #17665b; border-color: #17665b; color: #fff }
-.booking-holidays { display: flex; flex-wrap: wrap; gap: 6px 12px; padding: 0; margin: 10px 0 0; list-style: none; color: #61410e; font-size: .875rem }
+.booking-holidays { display: flex; flex-wrap: wrap; gap: 6px 12px; padding: 0; margin: 10px 0 0 calc(12.5% + 2.5px); list-style: none; color: #61410e; font-size: .875rem }
 .booking-holidays li { padding: 2px 6px; border-radius: 5px; background: #fff0c8 }
 .booking-times { padding: 12px 0 0 16px; border-inline-start: 1px solid #a9cec3 }
 #booking-status { margin-block: 8px }
@@ -590,6 +590,7 @@ section.faq .faq-list details p {color:#326052;background:#f8fcfb;padding-top:10
  #booking-calendar:not([hidden]) { grid-template-columns: minmax(0,1fr) }
  .booking-times { padding: 14px 0 0; border-inline-start: 0; border-top: 1px solid #a9cec3 }
  .booking-grid { border-spacing: 2px }
+ .booking-holidays { margin-inline-start: calc(12.5% + 1.75px) }
 }
 .booking-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 16px 0 0 }
 .booking-links a { color: inherit; text-underline-offset: .2em }

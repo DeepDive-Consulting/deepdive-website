@@ -95,6 +95,7 @@ function renderMonth() {
       if (day.getUTCMonth() !== month) continue;
       const key = isoDay(day);
       const holiday = holidays.get(key);
+      const weekend = offset >= 5;
       if (holiday) {
         cell.className = 'booking-holiday';
         cell.title = holiday;
@@ -103,7 +104,7 @@ function renderMonth() {
         item.textContent = day.getUTCDate() + '. ' + holiday;
         holidayList.append(item);
       }
-      if (!holiday && key >= firstBookingDay && availability[key]?.length) {
+      if (!holiday && !weekend && key >= firstBookingDay && availability[key]?.length) {
         const button = document.createElement('button');
         button.type = 'button';
         button.textContent = day.getUTCDate();
@@ -113,6 +114,10 @@ function renderMonth() {
         cell.append(button);
       } else {
         cell.textContent = day.getUTCDate();
+        if (!holiday) {
+          cell.className = weekend ? 'booking-weekend' : 'booking-unavailable';
+          cell.setAttribute('aria-label', dayLabel.format(day) + (weekend ? ', Wochenende' : ', nicht buchbar'));
+        }
       }
     }
   }
@@ -151,12 +156,15 @@ async function loadMonth() {
     if (request !== controller) return;
     availability = result.data;
     const holidayDates = holidaysFor(monthShown.getUTCFullYear());
-    const hasAvailability = Object.entries(availability).some(([date, times]) =>
-      date.startsWith(isoDay(monthShown).slice(0, 7)) && !holidayDates.has(date) && times.length);
+    const hasAvailability = Object.entries(availability).some(([date, times]) => {
+      const weekday = new Date(date).getUTCDay();
+      return date.startsWith(isoDay(monthShown).slice(0, 7)) &&
+        weekday >= 1 && weekday <= 5 && !holidayDates.has(date) && times.length;
+    });
     status.textContent = hasAvailability ? 'Wählen Sie einen Tag im Kalender.' : 'In diesem Monat sind keine Termine verfügbar.';
     renderMonth();
   } catch {
-    if (request === controller) status.textContent = 'Die freien Zeiten konnten nicht geladen werden. Bitte öffnen Sie den Kalender direkt auf Cal.com.';
+    if (request === controller) status.textContent = 'Die freien Zeiten konnten nicht geladen werden. Versuchen Sie es später erneut oder schreiben Sie mir.';
   } finally {
     clearTimeout(timeout);
   }
