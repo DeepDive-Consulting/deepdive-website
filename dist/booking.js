@@ -48,7 +48,7 @@ const prev = document.getElementById('booking-prev');
 const next = document.getElementById('booking-next');
 const earliestMonth = new Date(berlinDate.slice(0, 7) + '-01');
 let monthShown = new Date((berlinDate < firstBookingDay ? firstBookingDay : berlinDate.slice(0, 7) + '-01'));
-let availability = {};
+let availability;
 let selectedDay;
 let request;
 
@@ -100,11 +100,14 @@ function renderMonth() {
         cell.className = 'booking-holiday';
         cell.title = holiday;
         cell.setAttribute('aria-label', dayLabel.format(day) + ', ' + holiday);
+        const label = document.createElement('span');
+        label.className = 'booking-holiday-label';
+        label.textContent = holiday;
+        cell.append(String(day.getUTCDate()), label);
         const item = document.createElement('li');
         item.textContent = day.getUTCDate() + '. ' + holiday;
         holidayList.append(item);
-      }
-      if (!holiday && !weekend && key >= firstBookingDay && availability[key]?.length) {
+      } else if (!weekend && key >= firstBookingDay && availability?.[key]?.length) {
         const button = document.createElement('button');
         button.type = 'button';
         button.textContent = day.getUTCDate();
@@ -114,10 +117,9 @@ function renderMonth() {
         cell.append(button);
       } else {
         cell.textContent = day.getUTCDate();
-        if (!holiday) {
-          cell.className = weekend ? 'booking-weekend' : 'booking-unavailable';
-          cell.setAttribute('aria-label', dayLabel.format(day) + (weekend ? ', Wochenende' : ', nicht buchbar'));
-        }
+        if (weekend) cell.className = 'booking-weekend';
+        else if (availability && key >= berlinDate) cell.className = 'booking-unavailable';
+        cell.setAttribute('aria-label', dayLabel.format(day) + (weekend ? ', Wochenende' : ', nicht buchbar'));
       }
     }
   }
@@ -127,17 +129,19 @@ async function loadMonth() {
   request?.abort();
   const controller = new AbortController();
   request = controller;
-  availability = {};
+  availability = undefined;
   selectedDay = undefined;
   timesTitle.textContent = 'Freie Uhrzeiten';
   slots.replaceChildren();
   status.textContent = 'Freie Termine werden geladen.';
   calendar.hidden = false;
-  renderMonth();
   if (isoDay(monthShown) < firstBookingDay) {
+    availability = {};
+    renderMonth();
     status.textContent = 'Erstgespräche sind ab Januar 2027 buchbar.';
     return;
   }
+  renderMonth();
   const end = utcDate(monthShown.getUTCFullYear(), monthShown.getUTCMonth() + 1, 1);
   const endpoint = new URL('https://api.cal.com/v2/slots');
   endpoint.search = new URLSearchParams({
