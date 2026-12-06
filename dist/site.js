@@ -530,7 +530,7 @@ if(!marks.length)return;
 const cv=document.createElement('canvas'),cx=cv.getContext('2d',{willReadFrequently:true});
 const pct=(v,free)=>v.endsWith('%')?free*parseFloat(v)/100:parseFloat(v)||0;
 function tone(m){
-  const img=m.parentElement.querySelector(':scope>img');
+  const img=m.parentElement.querySelector(':scope>img,:scope>picture>img');
   if(!img||!img.naturalWidth)return;
   const ir=img.getBoundingClientRect(),mr=m.getBoundingClientRect();
   if(!ir.width||!ir.height)return;
@@ -550,7 +550,7 @@ function tone(m){
 }
 function close(m){m.classList.remove('is-open');m.setAttribute('aria-expanded','false');clearTimeout(m._t)}
 for(const m of marks){
-  const img=m.parentElement.querySelector(':scope>img');
+  const img=m.parentElement.querySelector(':scope>img,:scope>picture>img');
   if(img&&!img.complete)img.addEventListener('load',()=>tone(m),{once:true});else tone(m);
   m.addEventListener('click',e=>{
     e.preventDefault();e.stopPropagation();
