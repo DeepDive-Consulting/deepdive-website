@@ -1372,3 +1372,4 @@ a.ai-mark:is(:hover,:focus-visible) .ai-txt{max-width:14em;opacity:1}
 @media(max-width:760px){.hook .ai-mark{top:auto;bottom:24%;right:12px}.hero .ai-mark{top:calc(var(--photo-h) * .66);right:10px}}
 @media(max-width:760px){.hook-media>picture>img{-webkit-mask-image:linear-gradient(180deg,#000 var(--fade,52%),transparent 100%);mask-image:linear-gradient(180deg,#000 var(--fade,52%),transparent 100%)}}
 @media(max-width:760px){.hook .ai-mark{bottom:19%}.hero .ai-mark{top:calc(var(--photo-h) * .68)}.hook .ai-mark:not(.is-open),.hero .ai-mark:not(.is-open){opacity:.72}.hook .ai-mark,.hero .ai-mark{transition:opacity .3s ease}}
+@media(max-width:760px){.hero .ai-mark{top:calc(var(--photo-h) * .795)}}
