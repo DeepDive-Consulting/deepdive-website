@@ -1373,3 +1373,32 @@ a.ai-mark:is(:hover,:focus-visible) .ai-txt{max-width:14em;opacity:1}
 @media(max-width:760px){.hook-media>picture>img{-webkit-mask-image:linear-gradient(180deg,#000 var(--fade,52%),transparent 100%);mask-image:linear-gradient(180deg,#000 var(--fade,52%),transparent 100%)}}
 @media(max-width:760px){.hook .ai-mark{bottom:19%}.hero .ai-mark{top:calc(var(--photo-h) * .68)}.hook .ai-mark:not(.is-open),.hero .ai-mark:not(.is-open){opacity:.72}.hook .ai-mark,.hero .ai-mark{transition:opacity .3s ease}}
 @media(max-width:760px){.hero .ai-mark{top:calc(var(--photo-h) * .795)}}
+#fuss .signature .brand-title{position:relative;top:4px}
+#fuss .signature .wordmark.wm2{display:block;position:static;top:0;white-space:nowrap;font:850 44px/.8 "Segoe UI",sans-serif;letter-spacing:0;text-transform:uppercase;color:#09575e}
+#fuss .signature .wm2 svg.gear-o{width:23px;height:23px;vertical-align:-1px;margin:0 1px 0 0}
+#fuss .signature .wm2 .wm-txt{display:inline-block;vertical-align:baseline;line-height:1}
+#fuss .signature .wm2 .brand-title{display:block;position:static;top:0;padding:0;margin:0 0 3px;font:800 18px/1 "Segoe UI",sans-serif;letter-spacing:.03em}
+#fuss .signature .wm2 .wm-txt b{display:block;height:auto;margin:0;font:850 19px/1 "Segoe UI",sans-serif;letter-spacing:.035em;text-align:left}
+#fuss .signature .wm2 .wm-txt b::first-letter{font-size:inherit;line-height:inherit}
+#fuss .signature .wordmark.wm2{position:relative;top:-3px;font-size:50px}
+#fuss .signature .wm2 svg.gear-o{width:25px;height:25px}
+#fuss .signature .wm2 .brand-title{letter-spacing:.068em}
+/* Neues Logo (Header, Kalender, Footer) */
+.lg{--ink:#09575e;--sub:#09575e;display:inline-flex;align-items:center;white-space:nowrap;color:var(--ink);line-height:1;font-size:14px}
+.lg-ddc{position:relative;font:780 2.35em/1 Georgia,"Times New Roman",serif;letter-spacing:-.08em;padding-right:.42em;margin-right:.55em}
+.lg-bar{position:absolute;right:.12em;top:-.08em;width:.15em;height:.66em;background:currentColor;clip-path:polygon(0 0,100% 0,78% 100%,22% 100%);transform:rotate(10deg);transform-origin:50% 100%;border-radius:1px}
+.lg-dot{position:absolute;right:.148em;bottom:.155em;width:.16em;height:.16em;border-radius:50%;background:var(--mark-red)}
+.lg-wm{display:flex;flex-direction:column}
+.lg-t1{font:800 1.95em/1 "Segoe UI",system-ui,-apple-system,sans-serif;letter-spacing:-.015em}
+.lg-t1>span{position:relative}
+.lg-t1>span::after{content:"";position:absolute;left:0;right:0;bottom:.07em;height:max(1px,.032em);background:var(--mark-red);border-radius:9px;opacity:.95}
+.lg-t1 .u1::after{right:.03em}.lg-t1 .pp::after{left:.44em}
+.lg-t1 .u2::after{right:-.9em;background:linear-gradient(90deg,var(--mark-red),transparent 92%)}
+.lg-t2{display:flex;align-items:baseline;justify-content:space-between;margin-top:.36em;font:300 .9em/1 "Segoe UI",system-ui,-apple-system,sans-serif;text-transform:uppercase;color:var(--sub)}
+.lg-t2 .c{font-size:1.55em;line-height:.7}
+.lg-t2 svg{width:1.06em;height:1.06em;align-self:baseline;color:var(--mark-red);margin:0 .2em 0 .12em;flex:none;position:relative;top:.18em;animation:spin-gear 10s linear infinite}
+.lg-t2 .rest{display:flex;flex:1;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){.lg-t2 svg{animation:none}}
+.mast .lg{--ink:#fff;--sub:#d7ece5;font-size:12.5px}
+.booking-brand .lg{font-size:11px}
+#fuss .signature .lg{font-size:14px}
