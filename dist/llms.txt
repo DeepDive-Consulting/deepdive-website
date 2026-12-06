@@ -1,12 +1,16 @@
 # Deep Dive Consulting · David Hellmich
 
-> Wirtschaftspsychologische Unternehmensberatung aus Rodersdorf im Harz (Sachsen-Anhalt), online in ganz Deutschland. David Hellmich, Wirtschaftspsychologe (B.Sc., Hochschule Harz), berät kleine und mittlere Unternehmen, Gründer und Privatpersonen. Das erste Gespräch (30 Minuten, Video) ist kostenlos.
+> Wirtschaftspsychologische Unternehmensberatung aus Rodersdorf im Harz (Sachsen-Anhalt), online in ganz Deutschland. David Hellmich, Wirtschaftspsychologe (B.Sc., Hochschule Harz), berät kleine und mittlere Unternehmen, Gründer und Privatpersonen. Das erste Gespräch (20 Minuten, Video) ist kostenlos.
 
 ## Beratungsfelder
 - Servicequalität und Kundenzufriedenheit: Mystery Guest Besuche, Testkäufe, Dienstleistungen aus Kundensicht prüfen, Produktverbesserung
 - Marketing und Sichtbarkeit: Kanalwahl, Kampagnen, Website- und Shop-Check, SEO und GEO (Sichtbarkeit in KI-Suchen)
 - Personal: Stellenausschreibungen, strukturierte Auswahlinterviews und MMI, Bewerbungsprozess und Onboarding
 - Veränderung und Strategie: Bedarfsanalyse, Ziele, Meilensteine
+- KI-Einführung und Integration: ChatGPT, Codex, Claude und Claude Code einrichten und anwenden, über MCP-Schnittstellen anbinden, Websites und Shops mit KI-Unterstützung umsetzen
+
+## Transparenz
+- Diese Website ist mit Unterstützung von KI entstanden (ChatGPT, Codex, Claude, Claude Code, Claude Cowork). Inhalte und Angebote prüft und verantwortet David Hellmich selbst. Mit KI erstellte oder bearbeitete Bilder tragen das KI-Symbol der EU.
 
 ## Referenzen
 - Bloomli (bloomli.de): eigener Shopify-Shop für Kunstblumen, in fünf Sprachen aufgebaut
