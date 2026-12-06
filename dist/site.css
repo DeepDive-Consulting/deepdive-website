@@ -666,9 +666,7 @@ section.faq .faq-list details p {color:#326052;background:#f8fcfb;padding-top:10
  .hero .hero-portrait .byline strong{display:block;font-size:.95rem}
  .hero .hero-portrait .byline span{display:block;font-size:.76rem}
  .footer .footer-grid{grid-template-columns:1fr;gap:26px}
- .footer .footer-grid>div:last-child{display:flex;flex-wrap:wrap;gap:8px}
- .footer .footer-grid>div:last-child h3{flex-basis:100%;margin:0}
- .footer .footer-grid>div:last-child a{margin:0;padding:6px 12px;border:1px solid #b9d8cf;border-radius:20px;background:#ffffffa8;font-size:.9rem}
+ .footer .footer-topics{grid-template-columns:1fr;row-gap:14px}
  .signature{display:grid;justify-items:center;text-align:center}
  .copy-line{display:block}
  .booking-frame{padding:10px}
