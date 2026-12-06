@@ -1367,3 +1367,8 @@ a.ai-mark:is(:hover,:focus-visible) .ai-txt{max-width:14em;opacity:1}
 .hook-media>picture>img{display:block;width:100%;height:100%;object-fit:cover;object-position:var(--fx,50%) var(--fy,40%);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
 @media(max-width:760px){.hook-media>picture>img{object-position:var(--mx,50%) var(--my,35%);-webkit-mask-image:linear-gradient(180deg,#000 52%,transparent 100%);mask-image:linear-gradient(180deg,#000 52%,transparent 100%)}}
 #fuss .signature .brand{gap:5px}#fuss .signature .brand .ddc{padding-right:14px}#fuss .signature .brand-title{padding-left:1.06em}#fuss .signature .wordmark{position:relative;top:-5.5px}#fuss .signature .wordmark b{margin-top:2px}
+.hook-copy h2 .hl-1{display:block;white-space:nowrap}
+.service summary .area .ratings{color:#ffb400;text-shadow:0 0 6px #ffc83d99,0 1px 0 #c98a00}
+@media(max-width:760px){.hook .ai-mark{top:auto;bottom:24%;right:12px}.hero .ai-mark{top:calc(var(--photo-h) * .66);right:10px}}
+@media(max-width:760px){.hook-media>picture>img{-webkit-mask-image:linear-gradient(180deg,#000 var(--fade,52%),transparent 100%);mask-image:linear-gradient(180deg,#000 var(--fade,52%),transparent 100%)}}
+@media(max-width:760px){.hook .ai-mark{bottom:19%}.hero .ai-mark{top:calc(var(--photo-h) * .68)}.hook .ai-mark:not(.is-open),.hero .ai-mark:not(.is-open){opacity:.72}.hook .ai-mark,.hero .ai-mark{transition:opacity .3s ease}}
