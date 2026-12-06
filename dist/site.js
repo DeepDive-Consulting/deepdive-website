@@ -7,7 +7,7 @@ const T = document.documentElement.lang === 'en' ? {
   veraenderung: 'An idea becomes tangible once it is clear what should work differently day to day. From the starting point to the final review, we can shape the path together.'
  },
  start: '▷ Start', pause: 'Ⅱ Pause', startLabel: 'Start automatic rotation', pauseLabel: 'Pause automatic rotation',
- curve: 'View the change curve', method: 'My approach: situation analysis', autoPause: 'Pause automatic play', autoStart: 'Start automatic play',
+ curve: 'View the change curve', method: 'My approach: needs analysis', autoPause: 'Pause automatic play', autoStart: 'Start automatic play',
  menuOpen: 'Open menu', menuClose: 'Close menu', faqAll: 'Show frequently asked questions', refMore: 'Show all references', refLess: 'Show fewer references', faqHits: n => n + (n === 1 ? ' matching question' : ' matching questions')
 } : {
  greeting: 'Guten Tag Herr Hellmich,', closing: 'Freundliche Grüße', subject: 'Meine Anfrage an Deep Dive Consulting', interest: 'Ich interessiere mich für ', slot: 'Wunschzeit: ',
@@ -18,7 +18,7 @@ const T = document.documentElement.lang === 'en' ? {
   veraenderung: 'Eine Idee wird greifbar, wenn klar ist, was im Alltag anders laufen soll. Von der Ausgangslage bis zur Erfolgskontrolle lässt sich der Weg gemeinsam gestalten.'
  },
  start: '▷ Start', pause: 'Ⅱ Pause', startLabel: 'Automatischen Wechsel starten', pauseLabel: 'Automatischen Wechsel pausieren',
- curve: 'Veränderungskurve ansehen', method: 'So gehe ich vor: Bestandsanalyse', autoPause: 'Automatik pausieren', autoStart: 'Automatik starten',
+ curve: 'Veränderungskurve ansehen', method: 'So gehe ich vor: Bedarfsanalyse', autoPause: 'Automatik pausieren', autoStart: 'Automatik starten',
  menuOpen: 'Menü öffnen', menuClose: 'Menü schließen', faqAll: 'Häufige Fragen anzeigen', refMore: 'Alle Referenzen ansehen', refLess: 'Weniger anzeigen', faqHits: n => n + (n === 1 ? ' passende Frage' : ' passende Fragen')
 };
 
